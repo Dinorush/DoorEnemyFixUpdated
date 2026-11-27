@@ -5,7 +5,7 @@ using HarmonyLib;
 namespace DoorEnemyFixUpdated
 {
     // Using DoorEnemyFix GUID to override it
-    [BepInPlugin("Localia." + MODNAME, MODNAME, "1.1.3")]
+    [BepInPlugin("Localia." + MODNAME, MODNAME, "1.2.0")]
     internal sealed class EntryPoint : BasePlugin
     {
         public const string MODNAME = "DoorEnemyFix";
